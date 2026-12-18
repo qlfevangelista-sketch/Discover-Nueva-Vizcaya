@@ -85,8 +85,6 @@ main {
     margin-bottom: 15px;
 }
 
-/* ATTRACTION BUTTONS */
-
 #place-list {
     display: flex;
     flex-direction: column;
@@ -138,8 +136,6 @@ main {
     color: white;
     border-color: #2f4d6a;
 }
-
-/* ATTRACTION DETAILS */
 
 #place-details {
     border-top: 1px solid #dceaf5;
@@ -199,8 +195,6 @@ main {
     color: #2f4d6a;
 }
 
-/* DIRECTIONS BUTTON */
-
 .route-button {
     display: block;
     text-align: center;
@@ -221,9 +215,6 @@ main {
 .route-button:hover {
     background-color: #2f4d6a;
 }
-
-/* MAP */
-
 .map-panel {
     display: flex;
     flex-direction: column;
@@ -254,8 +245,6 @@ main {
     line-height: 1.6;
 }
 
-/* FOOTER */
-
 footer {
     background-color: #2f4d6a;
     color: white;
@@ -264,8 +253,6 @@ footer {
     margin-top: 30px;
     font-size: 13px;
 }
-
-/* RESPONSIVE DESIGN */
 
 @media (max-width: 950px) {
 
