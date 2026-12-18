@@ -74,9 +74,6 @@ var markers = [];
 
 var selectedMarker = null;
 
-
-// FONT AWESOME ICONS
-
 var attractionIcons = [
     "fa-solid fa-mountain",
     "fa-solid fa-water",
@@ -84,9 +81,6 @@ var attractionIcons = [
     "fa-solid fa-church",
     "fa-solid fa-tree"
 ];
-
-
-// CREATE ATTRACTION BUTTONS
 
 function createPlaceButtons() {
 
@@ -117,8 +111,6 @@ function createPlaceButtons() {
 
 }
 
-
-// DISPLAY ATTRACTION DETAILS
 
 function displayPlaceDetails(place) {
 
@@ -177,8 +169,6 @@ function displayPlaceDetails(place) {
 }
 
 
-// SELECT ATTRACTION
-
 function selectPlace(index) {
 
     var place = attractions[index];
@@ -234,8 +224,6 @@ var defaultIcon = L.divIcon({
 });
 
 
-// ACTIVE MAP MARKER
-
 var activeIcon = L.divIcon({
 
     className: "custom-marker",
@@ -247,9 +235,6 @@ var activeIcon = L.divIcon({
     iconAnchor: [15, 15]
 
 });
-
-
-// CREATE MAP MARKERS
 
 function createMapMarkers() {
 
@@ -299,8 +284,6 @@ function createMapMarkers() {
 
 }
 
-
-// INITIALIZE WEBSITE
 
 createPlaceButtons();
 
